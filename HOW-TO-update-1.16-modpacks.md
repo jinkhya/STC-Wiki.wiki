@@ -1,4 +1,4 @@
-First of all check that in your /home/*name*/.bashrc or /home/*name*/.zshrc you have this line added somewhere : 
+First of all check that in your /home/*name*/.bashrc or /home/*name*/.zshrc you have this line added somewhere :   
 alias dl='zsh /home/minecraft/downloader.sh'
 
 * Go in the modpack's folder you want to update :  
