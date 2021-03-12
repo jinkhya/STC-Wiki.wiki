@@ -15,7 +15,7 @@ And then the name : https://i.imgur.com/pcclKNF.png
 * Unzip it  
 ```unzip filename.zip```
 
-# Two situations from here : What you unzipped is either the server files (config, mods, kubejs folders) or a script to download everything.
+# Two situations from here, what you unzipped is either the server files (config, mods, kubejs folders) or a script to download everything.
 
 
 ## 1) You can't see folders like config, mods, scripts but instead you see something like startserver.sh and server-setup-config.yaml
