@@ -99,7 +99,30 @@ rm *
 cd ../ && mv ftbranks ftbchunks-server.toml ftbessentials-server.toml batchat serverconfig
 ```
 
-* **optional :** If you renamed the server's jar, rename it back :  
+## Check if forge was updated, if it was :  
+* delete libraries and server jar :  
+``` 
+cd /home/minecraft/E6
+rm -r libraries E6.jar
+cd update
+```
+
+* It gets tricky to find it/generate it from update since it's not the same way depending on the modpack.  
+> 1) You had all the files needed (config, mods folders and such) and you can see the forge-1.16.5-....jar and libraries folder or you had only a script to run to download everything which included forge files :    
+```mv libraries forge-1.16.5-* ../```  
+> 2) You had all the files needed (config, mods folders and such) **but** you don't see any forge jar nor libraries folder. You need to run the script that came with it :  
+Make it executable :  
+```chmod +x server-start.sh```  
+Run it :  
+```./server-start.sh```  
+It will ask do you want to force re-install, write 'y' for yes.
+You'll see `Installing Forge Server, please wait...` Once it's done and ask for eula you're done. You now have a forge-...jar and libraries folder which you can move :  
+```mv libraries forge-1.16.5-* ../```
+
+* Rename forge to the pack's name :  
+```mv forge-1.16.5-36.0.45.jar E6.jar```
+
+* **optional :** If you renamed the server's jar and you didn't update forge, rename it back :  
 ```mv E6.jar.dis E6.jar```
 
 * Start the server :  
