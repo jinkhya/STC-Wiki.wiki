@@ -105,7 +105,7 @@ cd ../ && mv ftbranks ftbchunks-server.toml ftbessentials-server.toml batchat se
 * Start the server :  
 ```spiffy start E6```
 
-You're done :) I like to keep the older folders for a while just in case I forgot to do something, like copy an important folder in config for example but up to you.
+You're done :) I like to keep the old folders for a while just in case I forgot to do something, like copy an important folder in config for example but up to you.
 
 
 
