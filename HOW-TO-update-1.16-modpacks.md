@@ -7,6 +7,9 @@ alias dl='zsh /home/minecraft/downloader.sh'
 * Create a folder called "update" (remove the old one if needed)  
 ```mkdir update```
 
+* Go in update folder:  
+```cd update```
+
 * Download the modpack's server files:  
 ```dl```   
 This script will ask you for the server files URL : https://i.imgur.com/54eTs5W.png  
